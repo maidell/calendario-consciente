@@ -37,6 +37,12 @@ O site pode ser servido como arquivos estáticos. Antes de publicar, confirmar a
 
 Consulte o planejamento e o inventário em `docs/`.
 
+## Resultados da campanha
+
+A devolutiva está em `resultados/index.html`, com acesso pela página inicial. Apresenta a proposta e os objetivos da campanha, indicadores dos 168 registros do Forms (11/11 a 03/12/2026), sínteses dos 11 capítulos e propostas para a continuidade. As barras permitem abrir o capítulo correspondente. A página oferece impressão e leitura no celular.
+
+Os dados publicados são agregados e as sínteses usam paráfrases. Respostas integrais e a planilha de trabalho ficam fora da pasta do site. A compilação mede registros de envio e preenchimento, sem estimar pessoas únicas ou mudança de comportamento.
+
 ## Ajustes editoriais de 06/11/2026
 
 A versão local incorpora a apresentação, instruções, galeria simplificada e créditos de Equipe EAD indicados em `ajustes_site 1.docx`. O registro está em [docs/AJUSTES-SITE-06-11-2026.md](docs/AJUSTES-SITE-06-11-2026.md). A abertura não usa o cabeçalho adicional; os capítulos preservam a navegação de retorno e o fluxo de leitura, escuta e participação. O envio desta revisão ao repositório `maidell/calendario-consciente`, branch `main`, foi autorizado pelo usuário após a revisão local. O endereço de publicação permanece `https://maidell.github.io/calendario-consciente/`.
