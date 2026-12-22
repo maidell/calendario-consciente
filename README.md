@@ -39,9 +39,9 @@ Consulte o planejamento e o inventário em `docs/`.
 
 ## Resultados da campanha
 
-A devolutiva está em `resultados/index.html`, com acesso pela página inicial. Apresenta a proposta e os objetivos da campanha, indicadores dos 168 registros do Forms (11/11 a 03/12/2026), sínteses dos 11 capítulos e propostas para a continuidade. As barras permitem abrir o capítulo correspondente. A página oferece impressão e leitura no celular.
+A devolutiva está em `resultados/index.html`, com acesso pela página inicial. Reúne os objetivos da campanha, as 168 participações recebidas (11/11 a 03/12/2026), um gráfico dos 11 capítulos, trechos das respostas e três propostas de continuidade. Ao selecionar uma barra, o leitor encontra uma síntese curta do tema e o acesso ao card original. O gráfico se adapta ao celular e também pode ser percorrido pelo teclado.
 
-Os dados publicados são agregados e as sínteses usam paráfrases. Respostas integrais e a planilha de trabalho ficam fora da pasta do site. A compilação mede registros de envio e preenchimento, sem estimar pessoas únicas ou mudança de comportamento.
+Os totais são agregados, as sínteses usam paráfrases e os trechos citados preservam o texto das respostas sem identificação. A planilha integral fica fora da pasta do site. A nota sobre a fonte e os créditos ficam recolhidos no rodapé.
 
 ## Ajustes editoriais de 06/11/2026
 
