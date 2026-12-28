@@ -41,4 +41,30 @@
       chooseChapter(Number(choices[target].dataset.chapter));
     });
   });
+
+  const voicePages = [...document.querySelectorAll('[data-voice-page]')];
+  const voicesMore = document.querySelector('#abrir-vozes');
+  const voicesBack = document.querySelector('#voltar-vozes');
+  let voicePage = 0;
+  document.querySelector('.voices-navigation').hidden = false;
+  function showVoices(page) {
+    const focusedButton = document.activeElement;
+    voicePage = Math.max(0, Math.min(page, voicePages.length - 1));
+    voicePages.forEach((group, index) => { group.hidden = index !== voicePage; });
+    voicesBack.hidden = voicePage === 0;
+    voicesMore.hidden = voicePage === voicePages.length - 1;
+    if (focusedButton.hidden) (voicesMore.hidden ? voicesBack : voicesMore).focus();
+    document.querySelector('#vozes-titulo').scrollIntoView({
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+      block: matchMedia('(max-width: 600px)').matches ? 'start' : 'nearest'
+    });
+  }
+  voicesMore.addEventListener('click', () => showVoices(voicePage + 1));
+  voicesBack.addEventListener('click', () => showVoices(voicePage - 1));
+  const countLine = document.querySelector('#palavra-contagem');
+  const cloudWords = [...document.querySelectorAll('[data-cloud-word]')];
+  cloudWords.forEach(button => button.addEventListener('click', () => {
+    cloudWords.forEach(word => word.classList.toggle('selected-word', word === button));
+    countLine.textContent = '“' + button.dataset.cloudWord + '” apareceu ' + button.dataset.wordCount + ' vezes nas respostas.';
+  }));
 })();

@@ -41,6 +41,10 @@ Consulte o planejamento e o inventário em `docs/`.
 
 A devolutiva está em `resultados/index.html`, com acesso pela página inicial. Reúne os objetivos da campanha, as 168 participações recebidas (11/11 a 03/12/2026), um gráfico dos 11 capítulos, trechos das respostas e três propostas de continuidade. Ao selecionar uma barra, o leitor encontra uma síntese curta do tema e o acesso ao card original. O gráfico se adapta ao celular e também pode ser percorrido pelo teclado.
 
+A galeria da biblioteca reúne três fotos da atividade no Senac Portão. As imagens com rostos visíveis foram tratadas para ocultá-los; uma das fotos mostra os estudantes de costas. Os originais identificáveis não fazem parte da publicação.
+
+A nuvem de palavras conta ocorrências nos textos das respostas, desconsiderando palavras de ligação e expressões introdutórias. O card reúne 14 trechos conferidos com a fonte, cobrindo os 11 capítulos, com os botões “Ver mais vozes” e “Voltar” para navegar no próprio card.
+
 Os totais são agregados, as sínteses usam paráfrases e os trechos citados preservam o texto das respostas sem identificação. A planilha integral fica fora da pasta do site. A nota sobre a fonte e os créditos ficam recolhidos no rodapé.
 
 ## Ajustes editoriais de 06/11/2026

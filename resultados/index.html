@@ -7,8 +7,8 @@
   <meta name="description" content="As participações e as vozes da campanha Pequenas Escutas, Grandes Reflexões. Resultados do Calendário Consciente no Mês da Consciência Negra.">
   <title>Resultados | Pequenas Escutas, Grandes Reflexões</title>
   <link rel="icon" href="../assets/imagens/sol.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="resultados.css?v=2">
-  <script src="resultados.js?v=2" defer></script>
+  <link rel="stylesheet" href="resultados.css?v=4">
+  <script src="resultados.js?v=4" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#resultados">Pular para os resultados</a>
@@ -58,13 +58,84 @@
 
       <section class="panel voices-panel" aria-labelledby="vozes-titulo">
         <div class="panel-heading"><h2 id="vozes-titulo">Vozes da comunidade</h2><p>Trechos de quem participou da conversa.</p></div>
-        <div class="quotes">
+        <div id="lista-vozes" aria-live="polite" aria-atomic="true">
+          <div class="quotes voices-group" data-voice-page="0">
           <figure class="voice"><blockquote><p>“O Posto de Saúde, do meu bairro, raramente tem médicos pretos ou pardos”</p></blockquote><figcaption>Capítulo 4 · Racismo internalizado</figcaption></figure>
           <figure class="voice"><blockquote><p>“Faria muita diferença se as lideranças adotassem uma postura mais intencional na hora de delegar papéis, buscando dar espaço para quem costuma ficar nos bastidores.”</p></blockquote><figcaption>Capítulo 6 · Ambiente de trabalho</figcaption></figure>
           <figure class="voice"><blockquote><p>“Tive pouco contato com obras de autores negros durante meus estudos.”</p></blockquote><figcaption>Capítulo 7 · Autores negros</figcaption></figure>
+          </div>
+          <div class="quotes voices-group" data-voice-page="1" hidden>
+          <figure class="voice"><blockquote><p>“Eu acho que ajudaria prestar mais atenção nas atitudes e não só nas palavras.”</p></blockquote><figcaption>Capítulo 1 · Racismo</figcaption></figure>
+          <figure class="voice"><blockquote><p>“ouvir atentamente e levar como aprendizado, pois todo mundo erra.”</p></blockquote><figcaption>Capítulo 2 · Negritude</figcaption></figure>
+          <figure class="voice"><blockquote><p>“Eu fico sem palavras quando acontece essas situações na Internet, na vida, nunca sei o que fazer quando acontece bem na minha frente.”</p></blockquote><figcaption>Capítulo 2 · Negritude</figcaption></figure>
+          </div>
+          <div class="quotes voices-group" data-voice-page="2" hidden>
+          <figure class="voice"><blockquote><p>“Aprendemos muito ouvindo as outras pessoas, entendendo diferentes pontos de vista”</p></blockquote><figcaption>Capítulo 3 · Branquitude</figcaption></figure>
+          <figure class="voice"><blockquote><p>“Com certeza se enturmar, ser incluída nos grupos e fazer amizades.”</p></blockquote><figcaption>Capítulo 5 · Ações afirmativas</figcaption></figure>
+          <figure class="voice"><blockquote><p>“Gosto de romances, fantasia e suspense, mas estou aberta a outros gêneros também.”</p></blockquote><figcaption>Capítulo 7 · Autores negros</figcaption></figure>
+          </div>
+          <div class="quotes voices-group" data-voice-page="3" hidden>
+          <figure class="voice"><blockquote><p>“Para uma atividade como essa, a principal mudança seria incluir produções nacionais dirigidas por pessoas negras e equilibrar dramas históricos com histórias sobre afeto, humor e cotidiano.”</p></blockquote><figcaption>Capítulo 8 · Cultura</figcaption></figure>
+          <figure class="voice"><blockquote><p>“é preciso combater os estereótipos, mesmo quando supostamente passam por elogios”</p></blockquote><figcaption>Capítulo 9 · Afetos</figcaption></figure>
+          <figure class="voice"><blockquote><p>“eu questionaria, mas pq vc concluiu isso?”</p></blockquote><figcaption>Capítulo 10 · Violência racial</figcaption></figure>
+          </div>
+          <div class="quotes voices-group" data-voice-page="4" hidden>
+          <figure class="voice"><blockquote><p>“Eu gostaria de ver uma mudança na forma como o tema é tratado ao longo do ano, deixando de ser um assunto restrito a datas específicas para se tornar uma prática diária.”</p></blockquote><figcaption>Capítulo 11 · Práticas antirracistas</figcaption></figure>
+          <figure class="voice"><blockquote><p>“dificilmente as palestras nos colégios mudam a forma de pensar das pessoas. infelizmente.”</p></blockquote><figcaption>Capítulo 11 · Práticas antirracistas</figcaption></figure>
+          </div>
         </div>
+        <nav class="voices-navigation" aria-label="Navegar pelas vozes da comunidade" hidden>
+          <button class="voices-back" id="voltar-vozes" type="button" aria-controls="lista-vozes" hidden>Voltar</button>
+          <button class="voices-more" id="abrir-vozes" type="button" aria-controls="lista-vozes">Ver mais vozes</button>
+        </nav>
       </section>
     </div>
+
+    <section class="panel word-section" aria-labelledby="palavras-titulo">
+      <div class="panel-heading"><h2 id="palavras-titulo">Palavras das reflexões</h2><p>As palavras que mais apareceram nos textos enviados.</p></div>
+      <div class="word-cloud" aria-label="Nuvem de palavras das respostas">
+        <button type="button" class="cloud-word" data-cloud-word="ouvir" data-word-count="23" style="--word-size:1.987rem;--word-color:#9a5500" aria-label="ouvir: 23 ocorrências nas respostas" title="23 ocorrências">ouvir</button>
+        <button type="button" class="cloud-word" data-cloud-word="atitudes" data-word-count="26" style="--word-size:2.048rem;--word-color:#00335c" aria-label="atitudes: 26 ocorrências nas respostas" title="26 ocorrências">atitudes</button>
+        <button type="button" class="cloud-word" data-cloud-word="sociedade" data-word-count="22" style="--word-size:1.965rem;--word-color:#00335c" aria-label="sociedade: 22 ocorrências nas respostas" title="22 ocorrências">sociedade</button>
+        <button type="button" class="cloud-word" data-cloud-word="pele" data-word-count="47" style="--word-size:2.402rem;--word-color:#00335c" aria-label="pele: 47 ocorrências nas respostas" title="47 ocorrências">pele</button>
+        <button type="button" class="cloud-word" data-cloud-word="trabalho" data-word-count="29" style="--word-size:2.105rem;--word-color:#52677f" aria-label="trabalho: 29 ocorrências nas respostas" title="29 ocorrências">trabalho</button>
+        <button type="button" class="cloud-word" data-cloud-word="respeito" data-word-count="54" style="--word-size:2.501rem;--word-color:#52677f" aria-label="respeito: 54 ocorrências nas respostas" title="54 ocorrências">respeito</button>
+        <button type="button" class="cloud-word" data-cloud-word="desigualdade" data-word-count="24" style="--word-size:2.007rem;--word-color:#004a87" aria-label="desigualdade: 24 ocorrências nas respostas" title="24 ocorrências">desigualdade</button>
+        <button type="button" class="cloud-word" data-cloud-word="cor" data-word-count="72" style="--word-size:2.730rem;--word-color:#9a5500" aria-label="cor: 72 ocorrências nas respostas" title="72 ocorrências">cor</button>
+        <button type="button" class="cloud-word" data-cloud-word="pessoas" data-word-count="193" style="--word-size:3.820rem;--word-color:#004a87" aria-label="pessoas: 193 ocorrências nas respostas" title="193 ocorrências">pessoas</button>
+        <button type="button" class="cloud-word" data-cloud-word="capacidade" data-word-count="32" style="--word-size:2.160rem;--word-color:#9a5500" aria-label="capacidade: 32 ocorrências nas respostas" title="32 ocorrências">capacidade</button>
+        <button type="button" class="cloud-word" data-cloud-word="negros" data-word-count="48" style="--word-size:2.416rem;--word-color:#9a5500" aria-label="negros: 48 ocorrências nas respostas" title="48 ocorrências">negros</button>
+        <button type="button" class="cloud-word" data-cloud-word="oportunidades" data-word-count="74" style="--word-size:2.754rem;--word-color:#52677f" aria-label="oportunidades: 74 ocorrências nas respostas" title="74 ocorrências">oportunidades</button>
+        <button type="button" class="cloud-word" data-cloud-word="negra" data-word-count="27" style="--word-size:2.067rem;--word-color:#004a87" aria-label="negra: 27 ocorrências nas respostas" title="27 ocorrências">negra</button>
+        <button type="button" class="cloud-word" data-cloud-word="preconceito" data-word-count="48" style="--word-size:2.416rem;--word-color:#004a87" aria-label="preconceito: 48 ocorrências nas respostas" title="48 ocorrências">preconceito</button>
+        <button type="button" class="cloud-word" data-cloud-word="pessoa" data-word-count="111" style="--word-size:3.143rem;--word-color:#00335c" aria-label="pessoa: 111 ocorrências nas respostas" title="111 ocorrências">pessoa</button>
+        <button type="button" class="cloud-word" data-cloud-word="conhecer" data-word-count="32" style="--word-size:2.160rem;--word-color:#004a87" aria-label="conhecer: 32 ocorrências nas respostas" title="32 ocorrências">conhecer</button>
+        <button type="button" class="cloud-word" data-cloud-word="racismo" data-word-count="61" style="--word-size:2.594rem;--word-color:#004a87" aria-label="racismo: 61 ocorrências nas respostas" title="61 ocorrências">racismo</button>
+        <button type="button" class="cloud-word" data-cloud-word="atenção" data-word-count="24" style="--word-size:2.007rem;--word-color:#9a5500" aria-label="atenção: 24 ocorrências nas respostas" title="24 ocorrências">atenção</button>
+        <button type="button" class="cloud-word" data-cloud-word="negras" data-word-count="58" style="--word-size:2.555rem;--word-color:#00335c" aria-label="negras: 58 ocorrências nas respostas" title="58 ocorrências">negras</button>
+        <button type="button" class="cloud-word" data-cloud-word="mostra" data-word-count="25" style="--word-size:2.028rem;--word-color:#52677f" aria-label="mostra: 25 ocorrências nas respostas" title="25 ocorrências">mostra</button>
+        <button type="button" class="cloud-word" data-cloud-word="dia" data-word-count="45" style="--word-size:2.372rem;--word-color:#52677f" aria-label="dia: 45 ocorrências nas respostas" title="45 ocorrências">dia</button>
+        <button type="button" class="cloud-word" data-cloud-word="falta" data-word-count="29" style="--word-size:2.105rem;--word-color:#00335c" aria-label="falta: 29 ocorrências nas respostas" title="29 ocorrências">falta</button>
+        <button type="button" class="cloud-word" data-cloud-word="situações" data-word-count="28" style="--word-size:2.086rem;--word-color:#9a5500" aria-label="situações: 28 ocorrências nas respostas" title="28 ocorrências">situações</button>
+        <button type="button" class="cloud-word" data-cloud-word="situação" data-word-count="24" style="--word-size:2.007rem;--word-color:#00335c" aria-label="situação: 24 ocorrências nas respostas" title="24 ocorrências">situação</button>
+        <button type="button" class="cloud-word" data-cloud-word="causa" data-word-count="23" style="--word-size:1.987rem;--word-color:#52677f" aria-label="causa: 23 ocorrências nas respostas" title="23 ocorrências">causa</button>
+        <button type="button" class="cloud-word" data-cloud-word="aparência" data-word-count="22" style="--word-size:1.965rem;--word-color:#004a87" aria-label="aparência: 22 ocorrências nas respostas" title="22 ocorrências">aparência</button>
+        <button type="button" class="cloud-word" data-cloud-word="histórias" data-word-count="21" style="--word-size:1.944rem;--word-color:#52677f" aria-label="histórias: 21 ocorrências nas respostas" title="21 ocorrências">histórias</button>
+        <button type="button" class="cloud-word" data-cloud-word="racista" data-word-count="21" style="--word-size:1.944rem;--word-color:#9a5500" aria-label="racista: 21 ocorrências nas respostas" title="21 ocorrências">racista</button>
+        <button type="button" class="cloud-word" data-cloud-word="fala" data-word-count="20" style="--word-size:1.921rem;--word-color:#004a87" aria-label="fala: 20 ocorrências nas respostas" title="20 ocorrências">fala</button>
+        <button type="button" class="cloud-word" data-cloud-word="igualdade" data-word-count="20" style="--word-size:1.921rem;--word-color:#00335c" aria-label="igualdade: 20 ocorrências nas respostas" title="20 ocorrências">igualdade</button>
+      </div>
+      <p class="word-count" id="palavra-contagem" role="status">Selecione uma palavra para ver quantas vezes ela apareceu.</p>
+    </section>
+
+    <section class="exhibition" aria-labelledby="exposicao-titulo">
+      <div class="section-heading"><h2 id="exposicao-titulo">A campanha na biblioteca</h2><p>No Senac Portão, os cards e os áudios abriram espaço para leitura, escuta e conversa.</p></div>
+      <div class="photo-gallery" tabindex="0" aria-label="Fotos da atividade na biblioteca do Senac Portão">
+        <figure><a href="fotos/apresentacao-biblioteca.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Apresentação da atividade na biblioteca. Abre em outra aba."><img src="fotos/apresentacao-biblioteca.webp" alt="Participantes reunidos em mesas da biblioteca durante a apresentação da campanha, com os rostos ocultados." width="1448" height="1086" loading="lazy" decoding="async"></a><figcaption>Apresentação da atividade na biblioteca.</figcaption></figure>
+        <figure><a href="fotos/escuta-nos-computadores.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Cards e áudios nos computadores. Abre em outra aba."><img src="fotos/escuta-nos-computadores.webp" alt="Dois estudantes de costas diante dos computadores, com cards da campanha e fones de ouvido." width="1600" height="1200" loading="lazy" decoding="async"></a><figcaption>Cards e áudios nos computadores.</figcaption></figure>
+        <figure><a href="fotos/leitura-na-biblioteca.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar: Leitura e participação nos espaços da biblioteca. Abre em outra aba."><img src="fotos/leitura-na-biblioteca.webp" alt="Participantes lendo e usando celulares no espaço de convivência da biblioteca, com os rostos ocultados." width="1394" height="1128" loading="lazy" decoding="async"></a><figcaption>Leitura e participação nos espaços da biblioteca.</figcaption></figure>
+      </div>
+    </section>
 
     <section class="next-steps" aria-labelledby="continuidade-titulo">
       <div class="section-heading"><h2 id="continuidade-titulo">Para continuar a conversa</h2><p>As respostas apontam caminhos para as próximas ações.</p></div>
@@ -79,7 +150,7 @@
   <footer class="page-footer">
     <div class="container footer-content">
       <div><p class="footer-title">Calendário Consciente</p><p>Pequenas Escutas, Grandes Reflexões · Senac</p></div>
-      <details class="source-note"><summary>Sobre esta página</summary><div><p>Resultados organizados a partir das 168 participações enviadas ao formulário da campanha entre 11/11 e 03/12/2026. Os totais correspondem a envios. As falas são trechos das respostas, apresentados sem identificação.</p><p><strong>Concepção e desenvolvimento da campanha: Equipe EAD.</strong> Daniel Kaiss, Mateus Maidel, Renata Largura de Lima Furtado e Lilian de Almeida Ribeiro.</p></div></details>
+      <details class="source-note"><summary>Sobre esta página</summary><div><p>Resultados organizados a partir das 168 participações enviadas ao formulário da campanha entre 11/11 e 03/12/2026. Os totais correspondem a envios. As falas são trechos das respostas, apresentados sem identificação.</p><p>Na nuvem, foram contadas as ocorrências nas respostas abertas, sem palavras de ligação e expressões introdutórias. As formas no singular e no plural foram mantidas separadas. Os depoimentos são trechos literais selecionados, sem identificação.</p><p><strong>Concepção e desenvolvimento da campanha: Equipe EAD.</strong> Daniel Kaiss, Mateus Maidel, Renata Largura de Lima Furtado e Lilian de Almeida Ribeiro.</p></div></details>
     </div>
   </footer>
   <script type="application/json" id="chapter-data">[{"id":1,"title":"Informe-se sobre o racismo","short":"Racismo","count":31,"summary":"As respostas lembram que o racismo também aparece nas oportunidades que não chegam: uma entrevista, uma vaga de estudo ou uma chance de crescer no trabalho. Observar quem é ouvido e quem fica de fora ajuda a perceber essas barreiras."},{"id":2,"title":"Enxergue a negritude","short":"Negritude","count":20,"summary":"Ter amigos negros não encerra a conversa sobre uma fala racista. Nas respostas, aparecem a importância de ouvir o alerta e reconhecer o erro, além da dificuldade de saber como intervir quando a situação acontece."},{"id":3,"title":"Reconheça os privilégios da branquitude","short":"Branquitude","count":12,"summary":"Entrar em uma loja ou participar de uma entrevista pode envolver experiências muito diferentes. Os relatos falam de confiança, desconfiança e da importância de escutar o que outras pessoas vivem."},{"id":4,"title":"Perceba o racismo internalizado em você","short":"Racismo internalizado","count":17,"summary":"A distribuição das funções em restaurantes, lojas e outros espaços levou à discussão sobre oportunidades. Enquanto algumas respostas questionam essa desigualdade, outras ainda a tratam como algo normal."},{"id":5,"title":"Apoie políticas educacionais afirmativas","short":"Ações afirmativas","count":21,"summary":"As respostas pedem acolhimento para quem ingressa por ações afirmativas e questionam o julgamento da capacidade de alguém antes de conhecer sua trajetória. Também deixam perguntas sobre mérito e oportunidades para aprofundar em grupo."},{"id":6,"title":"Transforme seu ambiente de trabalho","short":"Trabalho","count":11,"summary":"Quando as oportunidades ficam sempre com as mesmas pessoas, outras contribuições passam despercebidas. Os registros sugerem ouvir a equipe, reconhecer diferentes habilidades e abrir espaço para novos participantes."},{"id":7,"title":"Leia autores negros","short":"Autores negros","count":5,"summary":"Os relatos apontam pouco contato com autores negros e vontade de conhecer outras obras. Os interesses incluem romances, fantasia, suspense e histórias de vida: um convite para ampliar as leituras oferecidas."},{"id":8,"title":"Questione a cultura que você consome","short":"Cultura","count":11,"summary":"A presença de personagens negros nas telas despertou perguntas sobre protagonismo e estereótipos. As respostas pedem histórias variadas, com afeto, humor, conquistas e diferentes formas de viver."},{"id":9,"title":"Conheça seus desejos e afetos","short":"Afetos","count":14,"summary":"As respostas relacionam padrões de beleza ao que aprendemos e consumimos. Há diferentes posições sobre preferências afetivas, com um ponto para a conversa: refletir sobre estereótipos e exclusões sem expor a vida pessoal de ninguém."},{"id":10,"title":"Combata a violência racial","short":"Violência racial","count":15,"summary":"Os textos questionam a suspeita levantada antes de conhecer os fatos. Ouvir, buscar informações e perguntar por que alguém foi considerado culpado aparecem como formas de interromper um julgamento automático."},{"id":11,"title":"Sejamos todos antirracistas","short":"Práticas antirracistas","count":11,"summary":"Conversar sobre racismo levou a propostas de rever materiais, acolher pessoas e manter atividades durante o ano. Também aparecem dúvidas sobre a continuidade das ações depois de uma palestra ou campanha."}]</script>
